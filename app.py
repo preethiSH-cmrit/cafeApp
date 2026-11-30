@@ -13,5 +13,9 @@ def login():
 def order():
     return "orders";
 
+@app.route('/alerts')
+def alert():
+    return "Notification"
+
 if __name__ =="__main__":
     app.run(debug=True)
